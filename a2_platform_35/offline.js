@@ -1,5 +1,5 @@
 ﻿{
-	"version": 1796710764,
+	"version": 1797834044,
 	"fileList": [
 		"data.js",
 		"c2runtime.js",
@@ -13,6 +13,7 @@
 		"images/ground-sheet0.png",
 		"images/coinbox-sheet0.png",
 		"images/coin-sheet0.png",
+		"images/sprite6-sheet0.png",
 		"icon-16.png",
 		"icon-32.png",
 		"icon-114.png",

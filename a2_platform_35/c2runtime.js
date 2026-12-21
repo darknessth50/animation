@@ -18341,8 +18341,8 @@ cr.behaviors.solid = function(runtime)
 }());
 cr.getObjectRefTable = function () { return [
 	cr.plugins_.Text,
-	cr.plugins_.Sprite,
 	cr.plugins_.TiledBg,
+	cr.plugins_.Sprite,
 	cr.behaviors.solid,
 	cr.behaviors.Platform,
 	cr.plugins_.Sprite.prototype.cnds.IsOverlappingOffset,
